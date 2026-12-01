@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+pgvector
+pydantic-settings
+google-genai
+pymupdf
+python-docx
+openpyxl
+python-multipart

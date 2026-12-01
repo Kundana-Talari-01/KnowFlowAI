@@ -1,0 +1,77 @@
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.local.env
+*.secrets.*
+application-local.yml
+application-local.yaml
+application-local.properties
+application-*-local.yml
+application-*-local.yaml
+application-*-local.properties
+
+# Python environments, caches, and test/build output
+**/.venv/
+**/venv/
+**/env/
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+dist/
+wheels/
+
+# Java, Maven, and Gradle output
+**/target/
+**/build/
+.gradle/
+out/
+
+# IDE and operating-system metadata
+.idea/
+.vscode/
+.fleet/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, temporary files, and editor swap files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local uploads and user documents
+**/storage/uploads/
+**/uploads/
+
+# Local database files and backups
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.dump.gz
+*.backup
+*.bak
+*.sql.gz
+**/backups/
+
+# Generated evaluation outputs may contain user questions or document text.
+# Keep the evaluation scripts and metric implementation eligible for review.
+/experiments/task-3.1c/baseline-v1.1.json
+/experiments/task-3.2/query-rewrite-evaluation-v1.json
+/experiments/rag-evaluation/offline-evaluation-v1.json
